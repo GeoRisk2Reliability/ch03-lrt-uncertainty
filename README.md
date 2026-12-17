@@ -1,6 +1,6 @@
 # Chapter 3 - Statistical Uncertainty Quantification of Random Field Parameters
 
-Companion code for the book *Probabilistic Geotechnical Site Characterisation Using Limited Data* by Xiao-Hui Qi.
+Companion code for the book *Probabilistic Geotechnical Site Characterisation Using Limited Data* by Xiaohui Qi.
 
 This repository contains the Python code for Chapter 3 of the book. The chapter compares the moment method and maximum likelihood with the Whittle-Matern autocorrelation function, computes confidence intervals and regions with the Wald test and the likelihood ratio test, and turns the likelihood ratio test into a prior distribution for Bayesian updating.
 
