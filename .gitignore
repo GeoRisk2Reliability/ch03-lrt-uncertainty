@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.egg-info/
+chapters/*/output/*
+!chapters/ch03/output/rf500_appendix.npz
+!chapters/ch03/output/rf500_georisk.npz
